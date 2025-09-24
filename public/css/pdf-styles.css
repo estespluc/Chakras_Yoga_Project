@@ -1,0 +1,133 @@
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('file:///D:/02_ CURSOS/01_FP_ DES_ WEB/01_TEMARIO/13_PROYECTO/01_TAREAS/03_TAREA_03/01_LARAVEL/proyecto_yoga/public/fonts/SourceSansPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Source Sans Pro', sans-serif;
+    margin: 0 auto;
+    padding: 1rem;
+    color: #000;
+}
+
+
+h1, h2, .section-title {
+  font-weight: bold;
+}
+
+.container-custom {
+  border: 1px solid #000;
+  padding: 1rem;
+  background-color: #e0e0e0;
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.container-inner {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.rectangle-row {
+  overflow: hidden;
+  margin: 0 -10px;
+}
+
+.rectangle {
+  width: 30%;
+  height: 320px;
+  border: 1px solid black;
+  background-color: white;
+  border-radius: 5px;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  float: left;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden; /* evita que el contenido se desborde visualmente */
+}
+
+.rectangle_chakra {
+  width: 30%;
+  height: 220px;
+  border: 1px solid black;
+  background-color: white;
+  border-radius: 5px;
+  padding: 10px 10px 20px 10px;
+  box-sizing: border-box;
+  text-align: center;
+  float: left;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden; /* evita que el contenido se desborde visualmente */
+  }
+
+
+
+
+
+.rectangle img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  padding-bottom: 10px;
+}
+.image-wrapper {
+  height: 120px;
+  display: flex;
+  justify-content: center;   /* Centra horizontalmente */
+  align-items: center;       /* Centra verticalmente */
+}
+
+.image-wrapper img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.rectangle-text {
+  overflow: auto;
+  flex: 1;
+  width: 100%;
+  font-size: 0.8rem;
+}
+
+
+
+.image-description {
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.image-description img {
+  float: left;
+  width: 30%;
+  margin-right: 5%;
+}
+
+.image-description p {
+  float: left;
+  width: 65%;
+}
+
+/*Pasa de página routine*/
+.page-break-routine {
+  page-break-before: always;
+}
+
+/*Pasa de página un área*/
+.page-break-area {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}

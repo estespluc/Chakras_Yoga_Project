@@ -1,0 +1,626 @@
+
+
+/*  CSS Styles propios. */
+
+*{
+    font-family: "Source Sans Pro";
+  }
+  
+  .nav_general {
+      border-radius: 5px;
+      /*border:1px solid rgb(0, 0, 0);
+      background-color:rgb(255, 223, 163)!important;
+      color: rgb(93, 93, 93) !important;*/
+    }
+    .nav_create {
+      border-radius: 0px;
+      height: 70px;
+      border:0px solid rgb(0, 0, 0);
+      background-color:rgb(227, 227, 227)!important;
+      color: rgb(93, 93, 93) !important;
+    }
+
+    .progress_bar{
+      height: 15px;
+    background-color: rgb(255, 218, 150);
+    }
+
+    .progress_bar_container{
+      max-width: 60%;
+    }
+
+    /*Alternativa OSCURO */
+    body[data-bs-theme="dark"] .nav_create {
+       background-color: rgb(79, 79, 79)!important;
+    }
+
+    body[data-bs-theme="dark"] .icon {
+      color: #fff;
+    }
+
+  
+  .text_red{
+    color: red !important;
+  }
+  
+  /*HEADER*/
+  header{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    height: 80px;
+    background-color: opaque ;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+  }
+
+  .header-shadow {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+  }
+  
+  body {
+      margin: 0 auto;
+      
+      /*padding: 0 1em;*/
+  }
+     
+  footer {
+    margin-top: 1em;
+    margin-bottom: 1em;
+    text-align: center;
+  }
+    
+  .cabecera-1 {
+    /*width: 330px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;*/
+    font-family: "Source Sans Pro";
+}
+
+  
+/*MAIN area*/
+  main{
+    margin-top: 80px;
+    min-height: 100%;
+  }
+
+
+  
+
+  .main-home{ 
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+      padding: 24px 16px;
+      margin: 0px auto;
+      width: 100%;
+      max-width: 850px;
+  }
+  .main-routine{ 
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 24px 16px;
+    margin: 0px auto;
+    width: 100%;
+    max-width: 850px;
+  }
+
+
+  
+  /*Table*/
+  
+  .tabla_eel{
+      border-radius: 5px;
+      border:1px solid rgb(0, 0, 0);
+      background-color: white;
+      padding: 5px;
+  }
+  
+  
+  .tabla_dispo{
+    height: 100%;
+  }
+  
+  .tabla_dispo thead{
+    text-align: center;
+    border-spacing: 30px;
+  }
+  
+
+  /*Títulos*/
+  .titulos_fondo{
+    text-shadow: -1px 0 white, 0 1px white, 1px 0 white, 0 -1px white;
+  }
+  .big-title {
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+  .small-title {
+    font-size: 1em;
+    font-weight: normal;
+  }
+
+  /*Texto*/
+ 
+
+  /*Logo*/
+  .logo{
+    height: 60px;
+    margin: 10px;
+  }
+  
+  /*Chakra image*/
+  .chakras_img{
+    width: 100%;
+  }
+  .chakras{
+    display: block;
+    width: 100%;
+    height: auto;
+    opacity: 80%;
+  }
+
+
+
+  /*Log out*/
+  .nav-link img{
+    height: 16px;
+    
+  }
+
+/*HOME - CHAKRAS*/
+  .chakra-card {
+      border-radius: 1rem;
+      background-color: --bs-body-color;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 1rem;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+    .chakra-img {
+      max-width: 100%;
+      height: auto;
+      margin: 1rem 0;
+      border-radius: 0.5rem;
+    }
+  
+  /*CARROUSEL PLAN*/
+  .carousel_container{
+    height: 450px;
+    overflow-y: auto;
+  }
+  .steps_images{
+    height: 300px;
+    object-fit: contain;
+  }
+
+  .slide-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100%;
+  padding: 0;
+}
+
+.slide-text {
+  margin-bottom: 1rem;
+  color: var(--bs-body-color); /* se adapta a claro/oscuro */
+  text-align: center;
+}
+
+/* Indicadores personalizados */
+  /* Base (tamaño y forma) */
+  .carousel-indicators button {
+    width: 30px;
+    height: 12px;
+    margin: 0 4px;
+    border: none;
+    transition: all 0.3s ease;
+  }
+
+  /* Modo claro */
+  body[data-bs-theme="light"] .carousel-indicators button {
+    background-color: black;
+    opacity: 0.5;
+  }
+  body[data-bs-theme="light"] .carousel-indicators .active {
+    background-color: black;
+    opacity: 1;
+    
+  }
+
+  /* Modo oscuro */
+  body[data-bs-theme="dark"] .carousel-indicators button {
+    background-color: white!important;
+    opacity: 0.5;
+  }
+  body[data-bs-theme="dark"] .carousel-indicators .active {
+    background-color: white!important;
+    opacity: 1;
+    
+  }
+
+  body[data-bs-theme="dark"] .posture-image {
+  background-color: #e0e0e0;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+  /* Tema claro (por defecto) */
+.adaptive-warning {
+  background-color: var(--bs-warning-bg-subtle);
+  color: var(--bs-warning-text-emphasis);
+}
+
+/* Tema oscuro */
+body[data-bs-theme="dark"] .adaptive-warning  {
+  background-color: #e0c461; /* alternativo para bg-warning-subtle en oscuro */
+  color: #fff;
+}
+
+
+
+  /* Bootstrap Icons, controlar su color con clases como text-body */
+  .carousel-control-prev i,
+  .carousel-control-next i {
+    color: var(--bs-body-color); /* blanco o negro automático */
+    font-size: 2rem;
+  }
+
+
+
+  /*Routine steps*/
+  
+   .steps_box{
+    height: 150px;
+    width: 200px;
+   }
+   .steps_box div{
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgb(233, 233, 233);
+    text-align: center;
+   }
+   .button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgb(255, 223, 163);
+    text-align: center;
+    color: #212529;
+   }
+
+    .button_s{
+    height: 30px;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: rgb(255, 240, 211);
+    text-align: center;
+    color: #212529;
+   }
+
+  .button_actions_s{
+    height: 40px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.5px solid rgb(113, 113, 113);
+    border-radius: 5px;
+    background-color: rgb(255, 218, 150);
+    text-align: center;
+   }
+
+   /*Modo oscuro botones */
+   body[data-bs-theme="dark"] .button {
+      background-color:  #e0c461; /* solo fondo */
+      color: #fff;               /* solo texto */
+    }
+
+   .button_actions_s i{
+    color: #505050;
+   }
+
+  .form-check-input:checked  {
+    background-color: rgb(255, 218, 150);
+    border-color:  rgb(79, 79, 79);
+}
+
+   .button-container {
+    width: 350px;
+  }
+   
+  
+
+   .btn_options{
+    height: 50px;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgb(233, 233, 233);
+    text-align: center;
+    color: #212529;
+    
+    
+   }
+   .btn_options2{
+    height: 50px;
+    width: 100%;
+    margin: 5px;
+    display: flex;
+    align-items: center;  
+    justify-content: center;
+    border: 1px solid rgb(106, 106, 106);
+    border-radius: 5px;
+    background-color: rgb(242, 242, 242);
+    text-align: center;
+    color: #212529;
+    
+   }
+
+   #daysContainer{
+    display: none;
+   }
+   .daysActive{
+    display: flex;
+    flex-direction: column;
+
+   }
+
+   .steps_images_plan{
+    height: 500px;
+    object-fit: contain;
+  }
+  .steps_images_plan_m{
+    height: 300px;
+    object-fit: contain;
+  }
+ .steps_images_plan_s{
+    height: 100px;
+    object-fit: contain;
+  }
+   
+   /*SURVEY*/
+
+   input[type="radio"]:checked {
+    background-color: rgb(255, 201, 100)!important; 
+    border-color: rgb(255, 201, 100)!important;
+    accent-color: rgb(255, 201, 100)!important; /* Color personalizado */
+    }
+
+    /*Input inválidos*/
+    input.is-invalid {
+      outline: 2px solid red;
+    }
+
+
+
+   /*PLAN*/
+  
+   .container-routine {
+    display: none;
+  }
+
+   .container-custom {
+    border: 1px solid black;
+    background-color: rgb(223, 223, 223);
+    padding: 20px;
+  }
+  .section-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #212529;
+  }
+  .container-inner {
+    margin-top: 15px;
+    padding: 15px;
+    color: #212529;
+  }
+  .rectangles-container {
+    display: flex!important;
+    flex-wrap: wrap !important;
+    gap: 1rem; /* espacio entre rectángulos */
+    justify-content: center;
+    color: #212529;
+  }
+  .rectangle {
+    /*width: 30%;*/
+    min-width: 150px;
+    flex: 1 1 200px;
+    min-height: 300px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 3px;
+    padding: 10px;
+    text-align: center;
+  }
+  .rectangle img {
+    width: 100%;
+    height: auto;
+    max-height: 150px;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+  }
+  .rectangles-container img {
+    width: 100%;
+  }
+  .image-description-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+  }
+  .image-description-container img {
+    width: 30%;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+    
+  }
+
+
+  /*USERS*/
+  .buttonUser{
+    
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: rgb(255, 223, 163);
+    color: #212529;
+   }
+
+
+
+   /*TOAST*/
+   .custom-toast-height {
+    min-height: 150px; 
+  }
+
+  .custom-toast-height .toast-body {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    height: 100%; /
+}
+
+/* Estilo base */
+.toast-success {
+  background-color: #d1e7dd;
+  color: #0f5132;
+}
+.toast-error {
+  background-color: #f8d7da;
+  color: #842029;
+}
+.toast-warning {
+  background-color: #e0c461;
+  color: #010101;
+}
+.toast-info {
+  background-color: #cff4fc;
+  color: #055160;
+}
+
+/* Modo oscuro */
+body[data-bs-theme="dark"] .toast-success {
+  background-color: #1e4620;
+  color: #c7f2cc;
+}
+body[data-bs-theme="dark"] .toast-error {
+  background-color: #58151c;
+  color: #f8d7da;
+}
+body[data-bs-theme="dark"] .toast-warning {
+  background-color: #e0c461;
+  color: #464646;
+}
+body[data-bs-theme="dark"] .toast-info {
+  background-color: #055160;
+  color: #cff4fc;
+}
+
+
+/* Modo móvil..*/
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 1000;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar-nav > li {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.75rem;
+  }
+
+  .dropdown-menu {
+    position: static !important;
+    transform: none !important;
+    width: 100%;
+    text-align: center;
+    margin-top: 0.5rem;
+    box-shadow: none;
+    border: none;
+  }
+}
+
+
+/*MENU HAMBURGUESA*/
+.fullscreen-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background-color: var(--bs-body-bg);
+  z-index: 1055;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+  padding-top: 4rem;
+}
+
+.fullscreen-menu .nav-link {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
+
+.navbar-toggler.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 2rem;
+  border: none;
+  background: none;
+  z-index: 1060;
+}
+
+/*Modo oscuro. de hamburguesa*/
+/* Estilos para modo oscuro */
+[data-bs-theme="dark"] .navbar-collapse {
+  background-color: #212529 !important;
+  color: white;
+  border-radius: 0 0 10px 10px;
+}
+
+[data-bs-theme="dark"] .navbar-collapse .nav-link {
+  color: white !important;
+}
+
+[data-bs-theme="dark"] .dropdown-menu {
+  background-color: #343a40 !important;
+  border: none;
+}
+
+[data-bs-theme="dark"] .dropdown-item {
+  color: white !important;
+}
+
+[data-bs-theme="dark"] .dropdown-item:hover {
+  background-color: #495057 !important;
+}
+
+
