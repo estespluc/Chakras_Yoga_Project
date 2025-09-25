@@ -1,66 +1,241 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Chakra Yoga  App 
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Chakra Yoga App is an online app where you can get your yoga personalized routines based on specific chakras (energetic centers). This customized app aims to allow you to get your personalized yoga routines selecting the chakras you want to improve/work on or if you don't know, it would propose a list of chakras after complete a survey with questions about your physical and mental status. 
 
-## About Laravel
+This app constitutes the Capstone Project fot eh Web Development Technical Degree at Junta de Andalucia and it is conceived to showcase the key tools, languages and skills acquired during this intensive program.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Practising yoga adjusted to your needs and by the silence of your own home is very important to get the maximum of its benefits. Yoga practitioners usually don't know what it is good for them or where they would need to emphasize to improve their physical and mental health. Also, most of the time the practice got disturb by the fact of commuting, attending to specific scheduled times, listening/watching a video instead of focusing on the present and your body. This apps brings the opportunity to get your own personalized practice to be done at your own peace and with your safe and relax environment. 
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Anyone, beginners practitioners or advance can use this app. Beginners could use the option which suggests the chakras to work on after completing the personal survey about their physical and mental health. More advance practitioner could select the chakras to work on their yoga routines plan. For both, the customization of their yoga plan in terms of duration of the routines and number of routines per weeks are available. Also, both would have available the list of yoga plans created by theirself for practising again, printing in pdf, deleting them or marking as completed.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+This app also includes an administrator user which could manage the users and check the list of postures and plans in the database.
 
-## Learning Laravel
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Technologies used in this project:
+- **Backend:** Laravel 10 (PHP 8+)
+- **Frontend**: HTML5, CSS, Blade templates, JavaScript, Bootstrap 5
+- **Database**: MySQL
+- **Authentication**: Laravel Breeze
+- **PDF Export**: SnappyPDF (wkhtmltopdf)
+- **Tooling:** Composer, npm
+- **Deployment**: Alwaysdata
+- **Version Control**: Git
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-## Laravel Sponsors
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+## Table of Contents
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Prerequisites](#prerequisites)
+- [Installation](#Installation)
+- [Environment Variables](#environment-variables)
+- [Project Structure](#project-structure)
+- [Security & Git Hygiene](#security--git-hygiene)
+- [Author](#author)
+- [Links](#Links)
+- [License](#license)
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Features
+- User authentication (Laravel Breeze).
+- Chakra survey with automatic routine generation.
+- Manual chakra selection for custom routines.
+- Admin panel for managing postures and content.
+- Multi-language support (Blade `lang` files).
+- PDF generation (SnappyPDF + custom Blade views).
+- Responsive design with JavaScript + Bootstrap.
+- Two DB paths: **SQLite** for zero-setup, **MySQL** for XAMPP users.
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Tech Stack
+- **Backend:** Laravel 10 (PHP 8+)
+- **Frontend**: Blade templates, JavaScript, Bootstrap 5
+- **Database**: SQLite (default) or MySQL / MariaDB
+- **Authentication**: Laravel Breeze
+- **PDF Export**: SnappyPDF (wkhtmltopdf)
+- **Tooling:** Composer, npm
+- **Deployment**: Alwaysdata
+- **Version Control**: Git
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Prerequisites
+- PHP 8.2.4
+- Composer
+- Node.js 18+ & npm
+- (Optional) XAMPP / MySQL if you choose the MySQL path
+
+
+
+Verify locally:
+```bash
+php -v
+composer -V
+node -v
+npm -v
+```
+---
+
+## Installation
+
+1) **Clone the repository**
+```bash
+git clone https://github.com/estespluc/Chakras_Yoga_Project.git
+cd Chakras_Yoga_Project.git
+```
+
+2) **Install dependencies**
+```bash
+composer install
+npm install
+```
+
+3) **Environment setup**
+```bash
+# copy env and generate app key
+cp .env.example .env        # PowerShell: Copy-Item .env.example .env -Force
+php artisan key:generate
+```
+
+4) **Choose your database (pick ONE)**
+
+**A) SQLite (fastest for first run)**
+```bash
+# create the SQLite file
+mkdir -p database                # PowerShell: New-Item -ItemType Directory -Path .\database -Force | Out-Null
+touch database/database.sqlite   # PowerShell: New-Item -ItemType File -Path .\database\database.sqlite -Force | Out-Null
+
+# .env already defaults to DB_CONNECTION=sqlite
+php artisan optimize:clear
+php artisan migrate:fresh --seed   # drops/recreates tables, seeds demo data
+```
+
+**B) MySQL (XAMPP/WAMP/MAMP)**
+
+Edit `.env`:
+```dotenv
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306          # XAMPP may use 3307
+DB_DATABASE=laravel   # your database name
+DB_USERNAME=root
+DB_PASSWORD=
+```
+Then:
+```bash
+php artisan optimize:clear
+php artisan migrate:fresh --seed   # drops/recreates tables, seeds demo data
+```
+
+> Tip: use `php artisan db:seed` instead of `migrate:fresh --seed` if you **don’t** want to drop tables.
+
+5) **Run the app (development)**
+```bash
+npm run dev
+php artisan serve    # visit http://127.0.0.1:8000
+```
+
+6) **Build assets (production)**
+```bash
+npm run build
+```
+
+## Environment Variables
+`.env.example` is safe to commit and includes sane defaults:
+
+```dotenv
+APP_NAME="Yoga Chakra App"
+APP_ENV=local
+APP_KEY=
+APP_DEBUG=true
+APP_URL=http://127.0.0.1:8000
+
+# Default to SQLite for easiest first run
+DB_CONNECTION=sqlite
+# DB_DATABASE=   # leave blank to use database/database.sqlite
+
+# --- MySQL option (uncomment & edit if using MySQL) ---
+# DB_CONNECTION=mysql
+# DB_HOST=127.0.0.1
+# DB_PORT=3306
+# DB_DATABASE=laravel
+# DB_USERNAME=root
+# DB_PASSWORD=
+```
+
+> Never commit your real `.env`. Users will copy `.env.example` → `.env` and set **their** values.
+
+---
+
+## Project Structure
+```
+.
+├─ app/                 # Controllers, Models, Services (MVC)
+├─ database/
+│  ├─ migrations/
+│  └─ seeders/
+├─ public/              # Public webroot (index.php, images, etc.)
+├─ resources/
+│  ├─ views/            # Blade templates
+│  └─ js/, css/         # Frontend assets 
+├─ routes/
+│  ├─ auth.php
+│  ├─ web.php
+│  └─ api.php
+├─ tests/
+├─ .env.example
+├─ composer.json
+├─ composer.lock
+├─ package.json
+├─ package-lock.json
+├─ vite.config.*
+└─ artisan
+```
+
+
+
+---
+
+## Security & Git Hygiene
+- Do **not** commit: `.env`, `vendor/`, `node_modules`, build artifacts, or local SQLite DB files.
+- Keep lockfiles for reproducible installs: `composer.lock`, `package-lock.json`.
+- Useful `.gitignore` entries:
+```
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/.env
+/database/*.sqlite
+/database/*.db
+/.idea
+/.vscode
+```
+
+---
+
+## Author
+Esther Espejo Lucena
+
+
+---
+
+## Links
+
+https://github.com/estespluc/
+
+[LinkedIn – Esther Espejo Lucena](https://www.linkedin.com/in/estherespejo/)
+
+
+
+---
 
 ## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+MIT
